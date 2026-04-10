@@ -25,3 +25,27 @@ language = 'English'
 
 html_theme = 'alabaster'
 html_static_path = ['_static']
+
+extensions = [
+    'sphinx.ext.autodoc',
+    'sphinx.ext.viewcode',
+    'sphinx.ext.napoleon',
+    'sphinx_rtd_theme',
+    'sphinx_markdown_tables',
+    'myst_parser',
+]
+
+html_theme = 'sphinx_rtd_theme'
+
+source_suffix = {
+    '.rst': 'restructuredtext',
+    '.md': 'markdown',
+}
+
+myst_enable_extensions = [
+    'colon_fence', 'deflist', 'dollarmath',
+    'fieldlist', 'html_admonition', 'html_image',
+    'linkify', 'replacements', 'smartquotes',
+    'substitution', 'tasklist',
+]
+
